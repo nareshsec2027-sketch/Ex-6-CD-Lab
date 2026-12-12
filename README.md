@@ -1,7 +1,7 @@
 # Ex-6-IMPLEMENTATION-OF-THE-BACK-END-OF-THE-COMPILER-
 IMPLEMENTATION OF THE BACK END OF THE COMPILER 
 # Date :08-12-2026
-# Register Number :212225040007
+# Register Number :212223040127
 # Aim :
 To write a program to implement the back end of the compiler.
 # ALGORITHM
@@ -77,7 +77,7 @@ int main() {
 ```
 # OUTPUT
 
-<img width="1120" height="739" alt="image" src="https://github.com/user-attachments/assets/b7036f26-b311-426a-9ca3-07b79341feec" />
+<img width="1171" height="750" alt="image" src="https://github.com/user-attachments/assets/2074d3e6-26e5-45d9-a1d3-b5343d7b368d" />
 
 
 # Result
